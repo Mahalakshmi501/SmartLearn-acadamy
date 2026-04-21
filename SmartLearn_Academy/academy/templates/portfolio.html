@@ -1,0 +1,43 @@
+{% extends 'base.html' %}{% block title %}Portfolio - SmartLearn Academy{% endblock %}{% block content %}
+<div class="container">
+  <section class="page-header">
+    <h1>Student Projects Portfolio</h1>
+    <p>Showcasing amazing projects built by our students</p>
+  </section>
+
+  <section class="portfolio-grid">
+    {% for project in portfolio %}
+    <div class="portfolio-card">
+      <div class="portfolio-image">
+        <div class="image-placeholder">
+          {% if project.id == 1 %}
+          <i class="fas fa-shopping-cart"></i>
+          {% elif project.id == 2 %}
+          <i class="fas fa-share-nodes"></i>
+          {% elif project.id == 3 %}
+          <i class="fas fa-heart"></i>
+          {% elif project.id == 4 %}
+          <i class="fas fa-robot"></i>
+          {% elif project.id == 5 %}
+          <i class="fas fa-mobile"></i>
+          {% elif project.id == 6 %}
+          <i class="fas fa-chart-line"></i>
+          {% endif %}
+        </div>
+      </div>
+      <div class="portfolio-info">
+        <h3>{{ project.title }}</h3>
+        <p class="tech-stack"><i class="fas fa-code"></i> {{ project.tech }}</p>
+        <a href="#" class="btn btn-outline">View Project</a>
+      </div>
+    </div>
+    {% endfor %}
+  </section>
+
+  <section class="portfolio-cta">
+    <h2>Want to Build Your Portfolio?</h2>
+    <p>Join our courses and create amazing projects that impress employers.</p>
+    <a href="{% url 'courses' %}" class="btn btn-primary">Explore Courses</a>
+  </section>
+</div>
+{% endblock %}

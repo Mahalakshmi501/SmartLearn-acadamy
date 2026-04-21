@@ -1,0 +1,43 @@
+{% extends 'base.html' %}{% block title %}Gallery - SmartLearn Academy{% endblock %}{% block content %}
+<div class="container">
+  <section class="page-header">
+    <h1>Gallery</h1>
+    <p>Explore our world-class facilities and campus</p>
+  </section>
+
+  <section class="gallery-grid">
+    {% for item in gallery %}
+    <div class="gallery-item">
+      <div class="gallery-image">
+        <div class="image-placeholder">
+          {% if item.id == 1 %}
+          <i class="fas fa-chalkboard-user"></i>
+          {% elif item.id == 2 %}
+          <i class="fas fa-flask"></i>
+          {% elif item.id == 3 %}
+          <i class="fas fa-theater-masks"></i>
+          {% elif item.id == 4 %}
+          <i class="fas fa-book"></i>
+          {% elif item.id == 5 %}
+          <i class="fas fa-tree"></i>
+          {% elif item.id == 6 %}
+          <i class="fas fa-people-group"></i>
+          {% endif %}
+        </div>
+      </div>
+      <h3>{{ item.title }}</h3>
+      <p>{{ item.description }}</p>
+    </div>
+    {% endfor %}
+  </section>
+
+  <section class="gallery-info">
+    <h2>Virtual Tour Available</h2>
+    <p>
+      Want to explore our campus? Schedule a virtual tour with our admissions
+      team.
+    </p>
+    <a href="{% url 'contact' %}" class="btn btn-primary">Schedule Tour</a>
+  </section>
+</div>
+{% endblock %}

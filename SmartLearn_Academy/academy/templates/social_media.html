@@ -1,0 +1,49 @@
+{% extends 'base.html' %}{% block title %}Social Media - SmartLearn Academy{% endblock %}{% block content %}
+<div class="container">
+  <section class="page-header">
+    <h1>Connect With Us</h1>
+    <p>Follow our social media channels for updates, tips, and community</p>
+  </section>
+
+  <section class="social-links-section">
+    <div class="social-links-grid">
+      {% for link in social_links %}
+      <a href="{{ link.url }}" target="_blank" class="social-link-card">
+        <div class="social-icon">
+          <i class="{{ link.icon }}"></i>
+        </div>
+        <h3>{{ link.name }}</h3>
+        <p>Follow us on {{ link.name }}</p>
+      </a>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="social-content">
+    <h2>Content We Share</h2>
+    <div class="content-types">
+      <div class="content-card">
+        <i class="fas fa-lightbulb"></i>
+        <h4>Tips & Tricks</h4>
+        <p>Programming tips and best practices</p>
+      </div>
+      <div class="content-card">
+        <i class="fas fa-news"></i>
+        <h4>Industry News</h4>
+        <p>Latest tech industry updates</p>
+      </div>
+      <div class="content-card">
+        <i class="fas fa-star"></i>
+        <h4>Success Stories</h4>
+        <p>Student achievements and testimonials</p>
+      </div>
+      <div class="content-card">
+        <i class="fas fa-calendar"></i>
+        <h4>Events</h4>
+        <p>Webinars, workshops, and conferences</p>
+      </div>
+    </div>
+  </section>
+
+</div>
+{% endblock %}

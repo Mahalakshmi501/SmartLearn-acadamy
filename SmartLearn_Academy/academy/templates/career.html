@@ -1,0 +1,72 @@
+{% extends 'base.html' %}{% block title %}Career - SmartLearn Academy{% endblock %}{% block content %}
+<div class="container">
+  <section class="page-header">
+    <h1>Join Our Team</h1>
+    <p>Be part of the SmartLearn Academy family</p>
+  </section>
+
+  <section class="career-content">
+    <div class="open-positions">
+      <h2>Open Positions</h2>
+      <div class="positions-list">
+        {% for position in open_positions %}
+        <div class="position-card">
+          <div class="position-header">
+            <h3>{{ position.title }}</h3>
+            <span class="experience">{{ position.experience }}</span>
+          </div>
+          <p>
+            We're looking for talented professionals to join our growing team.
+          </p>
+          <button class="btn btn-outline">Apply Now</button>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+
+    <div class="why-join">
+      <h2>Why Join SmartLearn Academy?</h2>
+      <div class="perks-grid">
+        {% for perk in perks %}
+        <div class="perk-item">
+          <i class="fas fa-star"></i>
+          <h4>{{ perk }}</h4>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <section class="career-values">
+    <h2>Our Core Values</h2>
+    <div class="values-grid">
+      <div class="value-card">
+        <i class="fas fa-lightbulb"></i>
+        <h3>Innovation</h3>
+        <p>Drive technological advancement and continuous improvement</p>
+      </div>
+      <div class="value-card">
+        <i class="fas fa-handshake"></i>
+        <h3>Collaboration</h3>
+        <p>Work together to achieve common goals</p>
+      </div>
+      <div class="value-card">
+        <i class="fas fa-graduation-cap"></i>
+        <h3>Excellence</h3>
+        <p>Strive for the highest quality in everything we do</p>
+      </div>
+      <div class="value-card">
+        <i class="fas fa-globe"></i>
+        <h3>Community</h3>
+        <p>Build a supportive and inclusive environment</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="career-cta">
+    <h2>Ready to Make an Impact?</h2>
+    <p>Submit your application and join our innovative team today!</p>
+    <a href="{% url 'contact' %}" class="btn btn-primary">Contact HR</a>
+  </section>
+</div>
+{% endblock %}

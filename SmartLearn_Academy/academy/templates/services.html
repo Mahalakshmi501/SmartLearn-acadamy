@@ -1,0 +1,94 @@
+{% extends 'base.html' %}
+{% block title %}Services - SmartLearn Academy{% endblock %}
+{% block content %}
+
+<section class="page-header">
+    <div class="container">
+        <h1>Our Services</h1>
+        <p>Comprehensive learning solutions tailored to help you succeed in your tech career</p>
+    </div>
+</section>
+
+<section class="services-section">
+    <div class="container">
+        <div class="service-list">
+            <div class="service-item">
+                <div class="service-icon">🎓</div>
+                <h3>Online Courses</h3>
+                <p>Access our extensive library of self-paced courses. Learn at your own speed with lifetime access to course materials.</p>
+                <ul class="service-features">
+                    <li>24/7 access to content</li>
+                    <li>Interactive quizzes and assignments</li>
+                    <li>Downloadable resources</li>
+                    <li>Certificate of completion</li>
+                </ul>
+            </div>
+            <div class="service-item">
+                <div class="service-icon">📹</div>
+                <h3>Live Classes</h3>
+                <p>Join interactive live sessions with expert instructors. Ask questions, collaborate with peers, and get real-time feedback.</p>
+                <ul class="service-features">
+                    <li>Weekly live sessions</li>
+                    <li>Small class sizes</li>
+                    <li>Interactive Q&A</li>
+                    <li>Recording access</li>
+                </ul>
+            </div>
+            <div class="service-item">
+                <div class="service-icon">👨‍🏫</div>
+                <h3>One-on-One Mentorship</h3>
+                <p>Get personalized guidance from industry professionals. Receive career advice and project-specific help.</p>
+                <ul class="service-features">
+                    <li>Personal career guidance</li>
+                    <li>Code review sessions</li>
+                    <li>Project planning assistance</li>
+                    <li>Interview preparation</li>
+                </ul>
+            </div>
+            <div class="service-item">
+                <div class="service-icon">💼</div>
+                <h3>Corporate Training</h3>
+                <p>Custom training programs designed for teams and organizations. Upskill your workforce with our expert-led sessions.</p>
+                <ul class="service-features">
+                    <li>Custom curriculum design</li>
+                    <li>On-site or virtual training</li>
+                    <li>Progress tracking</li>
+                    <li>Team assessments</li>
+                </ul>
+            </div>
+            <div class="service-item">
+                <div class="service-icon">📚</div>
+                <h3>Learning Paths</h3>
+                <p>Structured learning journeys from beginner to expert. Follow curated paths designed by industry experts.</p>
+                <ul class="service-features">
+                    <li>Step-by-step progression</li>
+                    <li>Skill assessment</li>
+                    <li>Project-based learning</li>
+                    <li>Career milestone tracking</li>
+                </ul>
+            </div>
+            <div class="service-item">
+                <div class="service-icon">🎯</div>
+                <h3>Certification Programs</h3>
+                <p>Earn industry-recognized certifications. Validate your skills and boost your career prospects.</p>
+                <ul class="service-features">
+                    <li>Industry-standard certifications</li>
+                    <li>Practical assessments</li>
+                    <li>Digital badges</li>
+                    <li>Employer verification</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="cta-section">
+    <div class="container">
+        <h2>Ready to Start Your Learning Journey?</h2>
+        <p>Join thousands of students who have transformed their careers with SmartLearn Academy</p>
+        <a href="{% url 'contact' %}" class="btn btn-primary">Get Started Today</a>
+    </div>
+</section>
+
+{% endblock %}
+
