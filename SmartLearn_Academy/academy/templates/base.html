@@ -1,48 +1,46 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{% block title %}SmartLearn Academy{% endblock %}</title>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{% block title %}Pinky Marriage Bureau{% endblock %}</title>
     {% load static %}
-    <link rel="stylesheet" href="{% static 'css/style.css' %}">
-</head>
-<body>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}" />
+  </head>
+  <body>
     <!-- Navbar -->
     <nav class="navbar">
-        <div class="container">
-            <div class="logo">SmartLearn Academy</div>
-            <ul class="nav-links">
-                <li><a href="{% url 'home' %}">Home</a></li>
-                <li><a href="{% url 'courses' %}">Courses</a></li>
-                <li><a href="{% url 'services' %}">Services</a></li>
-                <li><a href="{% url 'gallery' %}">Gallery</a></li>
-                <li><a href="{% url 'portfolio' %}">Portfolio</a></li>
-                <li><a href="{% url 'social_media' %}">Social Media</a></li>
-                <li class="dropdown">
-                    <a href="{% url 'about' %}">About</a>
-                    <ul class="dropdown-menu">
-                        <li><a href="{% url 'contact' %}">Contact Us</a></li>
-                        <li><a href="{% url 'career' %}">Career</a></li>
-                        <li><a href="{% url 'blog' %}">Blog</a></li>
-                    </ul>
-                </li>
+      <div class="container">
+        <div class="logo">Pinky Marriage Bureau</div>
+        <ul class="nav-links">
+          <li><a href="{% url 'home' %}">Home</a></li>
+          <li><a href="{% url 'courses' %}">Success Stories</a></li>
+          <li><a href="{% url 'services' %}">Services</a></li>
+          <li><a href="{% url 'gallery' %}">Gallery</a></li>
+          <li><a href="{% url 'portfolio' %}">Portfolio</a></li>
+          <li><a href="{% url 'social_media' %}">Social Media</a></li>
+          <li class="dropdown">
+            <a href="{% url 'about' %}">About</a>
+            <ul class="dropdown-menu">
+              <li><a href="{% url 'contact' %}">Contact Us</a></li>
+              <li><a href="{% url 'career' %}">Career</a></li>
+              <li><a href="{% url 'blog' %}">Blog</a></li>
             </ul>
-        </div>
+          </li>
+        </ul>
+      </div>
     </nav>
 
     <!-- Main Content -->
-    <main class="container">
-        {% block content %}{% endblock %}
-    </main>
+    <main class="container">{% block content %}{% endblock %}</main>
 
     <!-- Footer -->
     <footer class="footer">
-        <div class="container">
-            <p>&copy; 2024 SmartLearn Academy. All rights reserved.</p>
-        </div>
+      <div class="container">
+        <p>&copy; 2024 Pinky Marriage Bureau. All rights reserved.</p>
+      </div>
     </footer>
 
     <script src="{% static 'js/script.js' %}"></script>
-</body>
+  </body>
 </html>

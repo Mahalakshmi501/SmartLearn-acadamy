@@ -1,4 +1,4 @@
-// SmartLearn Academy - Simple JavaScript for Beginners
+// Pinky Marriage Bureau - Simple JavaScript for Beginners
 
 document.addEventListener("DOMContentLoaded", function () {
   console.log("Website loaded!");
@@ -8,7 +8,7 @@ document.addEventListener("DOMContentLoaded", function () {
   forms.forEach((form) => {
     form.addEventListener("submit", function (e) {
       const inputs = this.querySelectorAll(
-        "input[required], textarea[required]"
+        "input[required], textarea[required]",
       );
       let isValid = true;
 

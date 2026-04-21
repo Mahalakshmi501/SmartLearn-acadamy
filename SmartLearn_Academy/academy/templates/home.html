@@ -1,67 +1,79 @@
-{% extends 'base.html' %}
-{% block title %}Home - SmartLearn Academy{% endblock %}
-{% block content %}
+{% extends 'base.html' %} {% block title %}Home - Pinky Marriage Bureau{% endblock %} {% block content %}
 
 <!-- Hero Section -->
 <section class="hero">
-    <div class="hero-content">
-        <h1>Welcome to SmartLearn Academy</h1>
-        <p>Unlock your potential with our expert-led technology courses. Learn at your own pace and build a brighter future.</p>
-        <a href="{% url 'courses' %}" class="btn btn-primary">Explore Courses</a>
-    </div>
+  <div class="hero-content">
+    <h1>Welcome to Pinky Marriage Bureau</h1>
+    <p>
+      Find your perfect life partner with our trusted matchmaking services. We
+      connect hearts and build happy families.
+    </p>
+    <a href="{% url 'services' %}" class="btn btn-primary">Find Your Match</a>
+  </div>
 </section>
 
 <!-- Features Section -->
 <section class="features">
-    <div class="container">
-        <h2>Why Choose SmartLearn Academy?</h2>
-        <div class="features-grid">
-            <div class="feature-card">
-                <div class="feature-icon">🎓</div>
-                <h3>Expert Instructors</h3>
-                <p>Learn from industry professionals with years of experience</p>
-            </div>
-            <div class="feature-card">
-                <div class="feature-icon">💰</div>
-                <h3>Affordable Pricing</h3>
-                <p>Quality education at prices that won't break your budget</p>
-            </div>
-            <div class="feature-card">
-                <div class="feature-icon">⏰</div>
-                <h3>Self-Paced Learning</h3>
-                <p>Study whenever and wherever it suits you best</p>
-            </div>
-            <div class="feature-card">
-                <div class="feature-icon">🏆</div>
-                <h3>Certificate on Completion</h3>
-                <p>Get recognized for your achievements with our certificates</p>
-            </div>
-        </div>
+  <div class="container">
+    <h2>Why Choose Pinky Marriage Bureau?</h2>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">💕</div>
+        <h3>Trusted Matchmaking</h3>
+        <p>
+          Professional matchmaking services with a proven track record of
+          successful marriages
+        </p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">👨‍👩‍👧‍👦</div>
+        <h3>Family-Oriented</h3>
+        <p>
+          We prioritize compatibility, values, and long-term happiness for both
+          families
+        </p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🔒</div>
+        <h3>Confidential & Secure</h3>
+        <p>
+          Your privacy is our priority. All information is handled with complete
+          confidentiality
+        </p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🏆</div>
+        <h3>Success Guarantee</h3>
+        <p>
+          Thousands of happy couples connected. Your success story could be next
+        </p>
+      </div>
     </div>
+  </div>
 </section>
 
 <!-- Stats Section -->
 <section class="stats">
-    <div class="container">
-        <div class="stats-grid">
-            <div class="stat-item">
-                <div class="stat-number">10,000+</div>
-                <div class="stat-label">Students Enrolled</div>
-            </div>
-            <div class="stat-item">
-                <div class="stat-number">50+</div>
-                <div class="stat-label">Expert Instructors</div>
-            </div>
-            <div class="stat-item">
-                <div class="stat-number">100+</div>
-                <div class="stat-label">Courses Available</div>
-            </div>
-            <div class="stat-item">
-                <div class="stat-number">95%</div>
-                <div class="stat-label">Success Rate</div>
-            </div>
-        </div>
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-item">
+        <div class="stat-number">5,000+</div>
+        <div class="stat-label">Happy Couples</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">15+</div>
+        <div class="stat-label">Years Experience</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">10,000+</div>
+        <div class="stat-label">Profiles Matched</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">98%</div>
+        <div class="stat-label">Success Rate</div>
+      </div>
     </div>
+  </div>
 </section>
 
 {% endblock %}
